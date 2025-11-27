@@ -1,0 +1,3 @@
+admin,admin123,ADMIN
+student,stud123,STUDENT
+faculty,faculty123,FACULTY
